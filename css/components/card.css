@@ -35,7 +35,7 @@
 .card-img-paris {
   background-image:
     linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
-    url('/my-profile/images/paris.jpg');
+    url('/wander/images/paris.jpg');
   background-size: cover;
   background-position: center;
 }
@@ -43,7 +43,7 @@
 .card-img-ny {
   background-image:
     linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
-    url('/my-profile/images/newyork.jpg');
+    url('/wander/images/newyork.jpg');
   background-size: cover;
   background-position: center;
 }
@@ -51,7 +51,7 @@
 .card-img-london {
   background-image:
     linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
-    url('/my-profile/images/london.jpg');
+    url('/wander/images/london.jpg');
   background-size: cover;
   background-position: center;
 }
